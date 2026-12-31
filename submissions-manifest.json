@@ -10,6 +10,7 @@
     "district": "Krishnagiri",
     "language": "Tamil",
     "offline_ready": true,
+    "github_username": "pmk2k7",
     "summary": "CSV கோப்பை csv.reader / csv.DictReader மூலம் படித்து அட்டவணையாகக் காட்டி, marks அடிப்படையில் வடிகட்டி/வரிசைப்படுத்தி, csv.writer வெளியீட்டைக் காட்டும் Offline சிம்முலேட்டர்."
   }
 ]
