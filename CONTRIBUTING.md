@@ -31,7 +31,7 @@ submissions/<topic>/<ஆசிரியர்-பெயர்>-<தலைப்�
 |---|---|---|
 | `title` | ஆம் | சிம்முலேட்டர் தலைப்பு |
 | `subject` | பரிந்துரை | `Computer Science` |
-| `topic` | ஆம் | `OOPs` / `Database` / `SQL` (repo-க்கு ஏற்ப) |
+| `topic` | ஆம் | `OOPs` / `Database` / `SQL` / `Python with CSV` / `Python with C++` (repo-க்கு ஏற்ப) |
 | `subtopic` | ஆம் | எ.கா. `Inheritance`, `Normalization`, `WHERE & ORDER BY` |
 | `related_topics` | விருப்பம் | தொடர்புடைய subtopic-களின் array |
 | `class` | ஆம் | `"12"` (அல்லது `"11"`) |
