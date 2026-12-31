@@ -1,0 +1,19 @@
+{
+  "title": "Python with CSV — ஊடாடும் CSV சிம்முலேட்டர்",
+  "subject": "Computer Science",
+  "topic": "Python with CSV",
+  "subtopic": "CSV File Handling",
+  "related_topics": ["csv.reader", "csv.DictReader", "csv.writer", "File Handling", "Lists and Dictionaries", "with open()"],
+  "class": "12",
+  "teacher_name": "P.MuthuKumar",
+  "designation": "PG Assistant / Computer Science Teacher",
+  "school": "GGHSS, Pochampalli",
+  "district": "Krishnagiri",
+  "language": "Tamil",
+  "offline_ready": true,
+  "original_work": true,
+  "license_agreed": true,
+  "github_username": "pmk2k7",
+  "credits": "P.MuthuKumar, GGHSS, Pochampalli, Krishnagiri",
+  "summary": "CSV கோப்பை csv.reader / csv.DictReader மூலம் படித்து அட்டவணையாகக் காட்டி, marks அடிப்படையில் வடிகட்டி/வரிசைப்படுத்தி, csv.writer வெளியீட்டைக் காட்டும் Offline சிம்முலேட்டர்."
+}

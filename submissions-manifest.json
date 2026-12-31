@@ -1,0 +1,15 @@
+[
+  {
+    "slug": "submissions/python-with-csv/muthukumar-python-csv/",
+    "title": "Python with CSV — ஊடாடும் CSV சிம்முலேட்டர்",
+    "topic": "Python with CSV",
+    "subtopic": "CSV File Handling",
+    "class": "12",
+    "teacher_name": "P.MuthuKumar",
+    "school": "GGHSS, Pochampalli",
+    "district": "Krishnagiri",
+    "language": "Tamil",
+    "offline_ready": true,
+    "summary": "CSV கோப்பை csv.reader / csv.DictReader மூலம் படித்து அட்டவணையாகக் காட்டி, marks அடிப்படையில் வடிகட்டி/வரிசைப்படுத்தி, csv.writer வெளியீட்டைக் காட்டும் Offline சிம்முலேட்டர்."
+  }
+]

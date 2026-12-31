@@ -1,0 +1,19 @@
+{
+  "title": "CSV மாணவர் மதிப்பெண் பட்டியல் — Filter & Sort சிம்முலேட்டர்",
+  "subject": "Computer Science",
+  "topic": "Python with CSV",
+  "subtopic": "CSV Filter & Sort",
+  "related_topics": ["csv.reader", "csv.DictReader", "csv.writer", "File Handling", "Lists and Dictionaries"],
+  "class": "12",
+  "teacher_name": "ஆசிரியர் பெயர்",
+  "designation": "PG Assistant / Computer Science Teacher",
+  "school": "பள்ளியின் பெயர்",
+  "district": "மாவட்டம்",
+  "language": "Tamil",
+  "offline_ready": true,
+  "original_work": true,
+  "license_agreed": true,
+  "github_username": "your-github-username",
+  "credits": "",
+  "summary": "ஒரு CSV கோப்பைப் படித்து, மதிப்பெண் அடிப்படையில் வடிகட்டி, வரிசைப்படுத்தி, முடிவைப் புதிய CSV ஆக எழுதுவதை ஊடாடியாகக் காட்டும் சிம்முலேட்டர்."
+}
